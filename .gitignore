@@ -1,0 +1,23 @@
+# Secrets / local environment
+.env
+
+# VS Code C/C++ IntelliSense cache
+.vscode/browse.vc.db*
+.vscode/*.db
+.vscode/*.db-*
+.vscode/ipch/
+
+# ROS 2 / colcon build artifacts (at any level)
+build/
+install/
+log/
+
+# tf2 frames viewer output
+frames_*.gv
+frames_*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
