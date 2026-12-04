@@ -73,7 +73,7 @@ ros2 launch slam_toolbox online_async_launch.py use_sim_time:=true
 ```
 
 If the map doesn't appear, check the TF tree first:
-
+    
 ```bash
 ros2 run tf2_tools view_frames      # want: map -> odom -> base_link -> laser
 ros2 topic hz /scan
